@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwiftCart | Best Collection For You</title>
+    <!-- font awesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+     <!-- tailwind+daisyUI -->
+      <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+<!-- stylesheet -->
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="site-header">
+      <nav class="nav container">
+        <a class="brand" href="#">
+          <span class="brand-text">SwiftCart</span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a class="nav-link active" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#products">Products</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="icon-btn" aria-label="Cart">
+            <!-- cart icon -->
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2Zm10 0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2ZM6.2 6h15.1c.6 0 1.1.3 1.3.8.2.5.2 1.1-.1 1.6l-2.9 5.2c-.3.6-.9 1-1.6 1H9.1l-.5 1.1c-.2.4.1.8.5.8H20v2H9.1c-1.6 0-2.7-1.7-2-3.2l.9-1.8L4.6 4H2V2h3.6c.4 0 .8.2.9.6L6.2 6Z"
+              />
+            </svg>
+          </button>
+
+          <button class="icon-btn hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+            <!-- hamburger icon -->
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 6h16v2H4V6Zm0 5h16v2H4v-2Zm0 5h16v2H4v-2Z" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <!-- mobile dropdown -->
+      <div class="mobile-menu container" id="mobileMenu" aria-hidden="true">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#products" class="mobile-link">Products</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+      </div>
+    </header>
+</body>
+</html>
